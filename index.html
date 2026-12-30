@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko" data-repo="DramaCY/dramaforge">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src blob:; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161d">
+<meta name="apple-mobile-web-app-title" content="드라마 관리자">
+<meta name="mobile-web-app-capable" content="yes">
+<title>DramaForge 관리자</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon.png" alt=""><b>DramaForge 관리자</b><button id="again" class="plain" hidden>새로 고침</button><button id="lock" class="plain" hidden>잠그기</button></header>
+<main id="main" aria-live="polite"><p class="muted center">불러오는 중…</p></main>
+<div id="sheet" class="sheet" hidden><div class="panel" role="dialog" aria-modal="true" id="panel"></div></div>
+<script src="app.js"></script>
+</body>
+</html>
